@@ -1,0 +1,399 @@
+{
+  "updatedAt": "2026-12-06T08:55:48.211",
+  "categories": [
+    {
+      "id": "anatomy",
+      "name": "Anatomy",
+      "group": "Medical",
+      "description": "",
+      "localAssetImage": "assets/images/3d_categories/anatomy.jpg",
+      "githubImagePath": "",
+      "displayOrder": 1,
+      "isPublished": true,
+      "isPopular": true
+    },
+    {
+      "id": "biology",
+      "name": "Biology",
+      "group": "Science",
+      "description": "",
+      "localAssetImage": "assets/images/3d_categories/biology.jpg",
+      "githubImagePath": "",
+      "displayOrder": 2,
+      "isPublished": true,
+      "isPopular": true
+    },
+    {
+      "id": "nursing_procedures",
+      "name": "Nursing Procedures",
+      "group": "Medical",
+      "description": "",
+      "localAssetImage": "assets/images/3d_categories/nursing.jpg",
+      "githubImagePath": "",
+      "displayOrder": 3,
+      "isPublished": true,
+      "isPopular": true
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "group": "Science",
+      "description": "",
+      "localAssetImage": "assets/images/3d_categories/physics.jpg",
+      "githubImagePath": "",
+      "displayOrder": 4,
+      "isPublished": true,
+      "isPopular": false
+    }
+  ],
+  "subcategories": [
+    {
+      "id": "cardiovascular_system",
+      "categoryId": "anatomy",
+      "name": "Cardiovascular System",
+      "description": "",
+      "localAssetImage": "",
+      "githubImagePath": "",
+      "displayOrder": 1,
+      "isPublished": true
+    },
+    {
+      "id": "cell_biology",
+      "categoryId": "biology",
+      "name": "Cell Biology",
+      "description": "",
+      "localAssetImage": "",
+      "githubImagePath": "",
+      "displayOrder": 1,
+      "isPublished": true
+    },
+    {
+      "id": "digestive_system",
+      "categoryId": "anatomy",
+      "name": "Digestive System",
+      "description": "",
+      "localAssetImage": "",
+      "githubImagePath": "",
+      "displayOrder": 2,
+      "isPublished": true
+    },
+    {
+      "id": "genetics",
+      "categoryId": "biology",
+      "name": "Genetics",
+      "description": "",
+      "localAssetImage": "",
+      "githubImagePath": "",
+      "displayOrder": 2,
+      "isPublished": true
+    },
+    {
+      "id": "human_physiology",
+      "categoryId": "biology",
+      "name": "Human Physiology",
+      "description": "",
+      "localAssetImage": "",
+      "githubImagePath": "",
+      "displayOrder": 3,
+      "isPublished": true
+    },
+    {
+      "id": "skeletal_system",
+      "categoryId": "anatomy",
+      "name": "Skeletal System",
+      "description": "",
+      "localAssetImage": "",
+      "githubImagePath": "",
+      "displayOrder": 3,
+      "isPublished": true
+    },
+    {
+      "id": "plant_biology",
+      "categoryId": "biology",
+      "name": "Plant Biology",
+      "description": "",
+      "localAssetImage": "",
+      "githubImagePath": "",
+      "displayOrder": 4,
+      "isPublished": true
+    },
+    {
+      "id": "muscular_system",
+      "categoryId": "anatomy",
+      "name": "Muscular System",
+      "description": "",
+      "localAssetImage": "",
+      "githubImagePath": "",
+      "displayOrder": 4,
+      "isPublished": true
+    },
+    {
+      "id": "microbiology",
+      "categoryId": "biology",
+      "name": "Microbiology",
+      "description": "",
+      "localAssetImage": "",
+      "githubImagePath": "",
+      "displayOrder": 5,
+      "isPublished": true
+    },
+    {
+      "id": "respiratory_system",
+      "categoryId": "anatomy",
+      "name": "Respiratory System",
+      "description": "",
+      "localAssetImage": "",
+      "githubImagePath": "",
+      "displayOrder": 5,
+      "isPublished": true
+    },
+    {
+      "id": "reproduction",
+      "categoryId": "biology",
+      "name": "Reproduction",
+      "description": "",
+      "localAssetImage": "",
+      "githubImagePath": "",
+      "displayOrder": 6,
+      "isPublished": true
+    },
+    {
+      "id": "nervous_system",
+      "categoryId": "anatomy",
+      "name": "Nervous System",
+      "description": "",
+      "localAssetImage": "",
+      "githubImagePath": "",
+      "displayOrder": 6,
+      "isPublished": true
+    },
+    {
+      "id": "evolution",
+      "categoryId": "biology",
+      "name": "Evolution",
+      "description": "",
+      "localAssetImage": "",
+      "githubImagePath": "",
+      "displayOrder": 7,
+      "isPublished": true
+    },
+    {
+      "id": "urinary_system",
+      "categoryId": "anatomy",
+      "name": "Urinary System",
+      "description": "",
+      "localAssetImage": "",
+      "githubImagePath": "",
+      "displayOrder": 7,
+      "isPublished": true
+    },
+    {
+      "id": "reproductive_system",
+      "categoryId": "anatomy",
+      "name": "Reproductive System",
+      "description": "",
+      "localAssetImage": "",
+      "githubImagePath": "",
+      "displayOrder": 8,
+      "isPublished": true
+    },
+    {
+      "id": "integumentary_system",
+      "categoryId": "anatomy",
+      "name": "Integumentary System",
+      "description": "",
+      "localAssetImage": "",
+      "githubImagePath": "",
+      "displayOrder": 9,
+      "isPublished": true
+    }
+  ],
+  "models": [
+    {
+      "modelId": "human_digestive_system_33236",
+      "name": "Human Digestive System",
+      "categoryId": "anatomy",
+      "subcategoryId": "digestive_system",
+      "description": "Alimentary canal and accessory organs responsible for digestion and nutrient absorption.",
+      "aboutDescription": "Explore the gastrointestinal tract and accessory digestive organs in 3D, from ingestion in the oral cavity to nutrient absorption and waste elimination.",
+      "format": "glb",
+      "typeTag": "Organs",
+      "difficulty": "Medium",
+      "duration": 12,
+      "githubThumbnailPath": "thumbnails/models/digestive_system.png",
+      "githubGalleryPaths": [],
+      "localThumbnailAsset": "",
+      "githubModelPath": "models/general/digestive_system.glb",
+      "localModelAsset": "",
+      "fileSizeBytes": 0,
+      "isAnimated": false,
+      "isPublished": true,
+      "isFeatured": false,
+      "popularityScore": 85,
+      "createdAt": "2026-12-06T08:12:13.236",
+      "keyFeatures": [
+        "Interactive 360° View",
+        "Interactive Labels",
+        "Part Information"
+      ],
+      "highYieldPoints": [
+        "The small intestine (specifically the jejunum and ileum) is the primary site for chemical digestion and nutrient absorption.",
+        "Bile is synthesized by hepatocytes in the liver and stored/concentrated in the gallbladder to emulsify fats.",
+        "Parietal cells in the stomach secrete hydrochloric acid (HCl) and intrinsic factor required for Vitamin B12 absorption.",
+        "The exocrine pancreas secretes digestive enzymes (amylase, lipase, trypsinogen) and bicarbonate to neutralize acidic chyme in the duodenum."
+      ],
+      "parts": [
+        {
+          "id": "esophagus",
+          "name": "Esophagus",
+          "description": "Muscular tube (~25 cm) connecting the pharynx to the stomach, propelling food via peristalsis.",
+          "position": "0.00m 0.22m -0.02m",
+          "normal": "0m 0m 1m",
+          "cameraOrbit": "0deg 75deg 85%"
+        },
+        {
+          "id": "stomach",
+          "name": "Stomach",
+          "description": "J-shaped muscular organ that churns food with gastric juice (HCl and pepsin) to form chyme.",
+          "position": "0.05m 0.10m 0.03m",
+          "normal": "0m 0m 1m",
+          "cameraOrbit": "20deg 75deg 80%"
+        },
+        {
+          "id": "liver",
+          "name": "Liver",
+          "description": "Largest internal organ; produces bile for lipid emulsification, metabolizes nutrients, and detoxifies blood.",
+          "position": "-0.06m 0.12m 0.04m",
+          "normal": "0m 0m 1m",
+          "cameraOrbit": "-25deg 75deg 80%"
+        },
+        {
+          "id": "gallbladder",
+          "name": "Gallbladder",
+          "description": "Pear-shaped sac beneath the liver that stores and concentrates bile before releasing it into the duodenum.",
+          "position": "-0.04m 0.07m 0.04m",
+          "normal": "0m 0m 1m",
+          "cameraOrbit": "-20deg 80deg 75%"
+        },
+        {
+          "id": "pancreas",
+          "name": "Pancreas",
+          "description": "Retroperitoneal gland with exocrine (digestive enzymes, bicarbonate) and endocrine (insulin, glucagon) functions.",
+          "position": "0.01m 0.06m -0.02m",
+          "normal": "0m 0m 1m",
+          "cameraOrbit": "10deg 80deg 75%"
+        },
+        {
+          "id": "small_intestine",
+          "name": "Small Intestine",
+          "description": "Coiled tube (~6 m) divided into duodenum, jejunum, and ileum; primary site of enzymatic digestion and absorption.",
+          "position": "0.00m -0.03m 0.04m",
+          "normal": "0m 0m 1m",
+          "cameraOrbit": "0deg 80deg 85%"
+        },
+        {
+          "id": "large_intestine",
+          "name": "Large Intestine",
+          "description": "Frames the small intestine (cecum, colon, rectum); absorbs water and electrolytes and forms feces.",
+          "position": "-0.07m -0.02m 0.03m",
+          "normal": "0m 0m 1m",
+          "cameraOrbit": "-15deg 80deg 90%"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q1",
+          "question": "Which segment of the gastrointestinal tract is the primary site for nutrient absorption?",
+          "options": [
+            "Small Intestine",
+            "Stomach",
+            "Large Intestine",
+            "Esophagus"
+          ],
+          "correctIndex": 0,
+          "explanation": "The small intestine features circular folds, villi, and microvilli that maximize surface area for absorbing digested nutrients."
+        },
+        {
+          "id": "q2",
+          "question": "Which organ synthesizes bile to aid in the emulsification of dietary fats?",
+          "options": [
+            "Liver",
+            "Gallbladder",
+            "Pancreas",
+            "Duodenum"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hepatocytes in the liver synthesize bile, whereas the gallbladder only stores and concentrates it."
+        },
+        {
+          "id": "q3",
+          "question": "Which gastric cells secrete intrinsic factor necessary for Vitamin B12 absorption?",
+          "options": [
+            "Parietal cells",
+            "Chief cells",
+            "G cells",
+            "Goblet cells"
+          ],
+          "correctIndex": 0,
+          "explanation": "Parietal (oxyntic) cells in the gastric glands secrete both hydrochloric acid (HCl) and intrinsic factor."
+        }
+      ]
+    },
+    {
+      "modelId": "human_heart_87158",
+      "name": "Human Heart",
+      "categoryId": "anatomy",
+      "subcategoryId": "cardiovascular_system",
+      "description": "Four-chambered muscular organ pumping blood.",
+      "aboutDescription": "Explore the chambers, valves, and great vessels of the human heart in 3D.",
+      "format": "glb",
+      "typeTag": "Organs",
+      "difficulty": "Medium",
+      "duration": 10,
+      "githubThumbnailPath": "",
+      "githubGalleryPaths": [],
+      "localThumbnailAsset": "",
+      "githubModelPath": "https://github.com/bishak8/3d_model_SB/blob/main/models/anatomy/realistic_human_heart.glb",
+      "localModelAsset": "",
+      "fileSizeBytes": 0,
+      "isAnimated": false,
+      "isPublished": true,
+      "isFeatured": false,
+      "popularityScore": 80,
+      "createdAt": "2026-12-05T11:06:27.158",
+      "keyFeatures": [
+        "Interactive 360° View",
+        "Interactive Labels",
+        "Part Information"
+      ],
+      "highYieldPoints": [
+        "SA node is the primary pacemaker located in the right atrium.",
+        "Mitral valve separates the left atrium and left ventricle."
+      ],
+      "parts": [
+        {
+          "id": "aorta",
+          "name": "Aorta",
+          "description": "Main systemic artery arising from the left ventricle.",
+          "position": "0.02m 0.14m 0.01m",
+          "normal": "0m 1m 0m",
+          "cameraOrbit": "45deg 75deg 90%"
+        }
+      ],
+      "quizQuestions": [
+        {
+          "id": "q1",
+          "question": "Which chamber pumps oxygenated blood into the aorta?",
+          "options": [
+            "Left Ventricle",
+            "Right Ventricle",
+            "Left Atrium",
+            "Right Atrium"
+          ],
+          "correctIndex": 0,
+          "explanation": "The left ventricle ejects oxygenated blood through the aortic valve into the aorta."
+        }
+      ]
+    }
+  ]
+}
